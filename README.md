@@ -30,20 +30,6 @@
 
 ---
 
-### 📚 **Estudando agora**
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,docker,postgres" />
-</div>
-
-<p align="center">
-  Atualmente aprofundando meus conhecimentos em <strong>Java 21</strong>,
-  <strong>Spring Boot</strong>, APIs REST, segurança, bancos de dados
-  e desenvolvimento de aplicações backend.
-</p>
-
----
-
 ### 📊 **GitHub Stats**
 
 <div align="center">
